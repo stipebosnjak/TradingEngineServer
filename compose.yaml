@@ -1,0 +1,7 @@
+﻿services:
+  tradingengineserver:
+    image: tradingengineserver
+    build:
+      context: .
+      dockerfile: Dockerfile
+
